@@ -20,4 +20,4 @@ oplossing
 <img width="834" height="224" alt="image" src="https://github.com/user-attachments/assets/6d3da318-7853-4174-8e3c-97e66a60df7c" />
 - Keyboard navigatie test: Het schakelen tussen de besturings elementen (tab) doet het en het gebruiken van de pijltoetsen en ENTER (verder klikken/ klikken op een element) en SPACE(naar beneden scrollen) om hun waarden te manipuleren werkt ook.
 -De screenreader test is gelukt. Hiervoor heb ik het windows uitgeprobeerd door op Windows logo key + Ctrl + Enter te klikken.
-er zijn geen headings want er zijn alleen fotos en geen tekst
+-Op de homepage staat er alleen 1 h1 die te zien is als je klikt op de logo van pinterest, wat het niet duidelijk maakt dat het een h1 is.
